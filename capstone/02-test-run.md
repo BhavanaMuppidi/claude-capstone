@@ -111,14 +111,17 @@ When will the designer approve the two design changes?
 | The long example with the sprint board and the code freeze | Shorter example that says "use only when the answer is missing". |
 
 ### New reply
-I cannot confirm when the designer will approve the two changes. The documents do not give a date.
-What the documents say:
-- design-change-log.md (Owner: Designer, Date: 1 Dec 2026, Approval: In review) lists both changes as "Pending designer sign-off":
-  - D-1: Update primary button style (affects FE-107, Dev A)
-  - D-2: New empty-state illustrations (affects FE-108, Dev B)
-  No sign-off date is written for either one.
-- Warning: This log is "In review". It says, "both changes may be revised."
-- sprint-board.md (Owner: Project manager, Date: 2 Dec 2026, Approval: Approved) says FE-107 is "Waiting on design change D-1" and FE-108 is "Waiting on design change D-2".
-- release-plan.md (Owner: Product manager, Date: 16 Nov 2026, Approval: Approved) says the code freeze is 15 Dec 2026, and FE-105 to FE-110 must ship.
+I cannot confirm when the designer will approve the two design changes. The documents do not give a date.
 
-Next step: Because the sign-off dates are missing, you can ask the Designer. They own the design change log.
+What the documents say
+
+The design change log lists both changes as "Pending designer sign-off". It gives no sign-off date for D-1 or D-2.
+
+Source: design-change-log.md
+Owner: Designer
+Date: 1 Dec 2026
+Approval status: In review
+
+Warning: This log is "In review". The log says: "this log is still in review, so both changes may be revised."
+
+I cannot confirm the sign-off dates from the documents. The log is owned by the Designer, so you can ask them.
