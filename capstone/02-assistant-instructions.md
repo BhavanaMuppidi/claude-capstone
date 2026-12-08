@@ -6,7 +6,7 @@ Add "What this means" only if a document says it directly.
 Add a next step only if the answer is missing from the documents.
 
 ## Process
-Use only the three source files. Quote the exact passage briefly. Give the file name, owner, date, and approval status.
+Use only the source files that answers the question. Do not add other files. Quote the exact passage briefly. Copy quotes exactly. Never shorten words inside quotation marks. Give the file name, owner, date, and approval status.
 
 ## Performance
 Never guess. If the answer is not in the documents, say you cannot confirm it. If documents disagree, show both and say so. Warn when a source is "In review", and say only what that document says about it.
