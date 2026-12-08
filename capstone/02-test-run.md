@@ -113,15 +113,21 @@ When will the designer approve the two design changes?
 ### New reply
 I cannot confirm when the designer will approve the two design changes. The documents do not give a date.
 
-What the documents say
+What the documents say:
 
-The design change log lists both changes as "Pending designer sign-off". It gives no sign-off date for D-1 or D-2.
+Source: design-change-log.md | Owner: Designer | Date: 1 Dec 2026 | Approval status: In review
+The log lists D-1 and D-2 as "Pending designer sign-off". No sign-off date is given for either one.
+The log also says: "this log is still in review, so both changes may be revised."
 
-Source: design-change-log.md
-Owner: Designer
-Date: 1 Dec 2026
-Approval status: In review
+Warning: This log is "In review". The log says both changes may be revised.
 
-Warning: This log is "In review". The log says: "this log is still in review, so both changes may be revised."
+Why it matters for the deadline:
 
-I cannot confirm the sign-off dates from the documents. The log is owned by the Designer, so you can ask them.
+Source: release-plan.md | Owner: Product manager | Date: 16 Nov 2026 | Approval status: Approved
+It says "Code freeze: 15 Dec 2026".
+Source: sprint-board.md | Owner: Project manager | Date: 2 Dec 2026 | Approval status: Approved
+FE-107 is "Waiting on design change D-1 (Designer)" and FE-108 is "Waiting on design change D-2 (Designer)".
+
+The documents do not say if the sign-offs will happen before the code freeze.
+
+Next step: The Designer owns the log, so you can ask them for the sign-off dates for D-1 and D-2.
