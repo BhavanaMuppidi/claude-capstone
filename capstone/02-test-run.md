@@ -55,3 +55,42 @@ I cannot confirm when the designer will approve D-1 and D-2. The documents do no
 ## Next step
  
 Please ask the **Designer** for a committed sign-off date for D-1 and D-2. The Designer is the only person who can confirm this.
+
+# Test Run 2
+
+## Supported question
+How many tickets are left to do, and are any of them waiting on design?
+
+### Extra things in the old reply
+| Extra thing | Why it is a problem |
+|---|---|
+| "Half of the remaining work cannot move forward" | The board only says "Waiting on design". |
+| "FE-109 and FE-110 are not blocked" | No document says this. |
+| "Ask the designer for those dates" and the code freeze date | Nobody asked about dates. |
+
+### Cause and change
+Old instruction (the cause):
+> Give the facts first, then what they mean, then the next step.
+
+New instruction (the change):
+> Answer only the question that was asked. Give the facts first.
+> Add "What this means" only if a document says it directly.
+> Add a next step only if the answer is missing from the documents.
+
+### New reply
+Answer: 4 tickets are still to do. 2 of them are waiting on design.
+Source: sprint-board.md
+- Owner: Project manager
+- Date: 2 Dec 2026
+- Approval status: Approved
+
+Exact passage: "Totals: 10 tickets. 4 done, 2 in progress, 4 to do (2 of them waiting on design)."
+
+Which tickets are waiting on design:
+- FE-107 (Profile page new button style, Dev A): "Waiting on design change D-1 (Designer)"
+- FE-108 (Empty states, Dev B): "Waiting on design change D-2 (Designer)"
+
+The other 2 to-do tickets are FE-109 (Dark mode toggle, Dev A) and FE-110 (Accessibility fixes, Dev B). They have no design note.
+
+### Result
+Fixed. Everything in the new reply is in sprint-board.md. There is no extra deadline, contact, rule or answer.
