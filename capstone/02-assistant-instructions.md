@@ -9,7 +9,7 @@ Add a next step only if the answer is missing from the documents.
 Use only the three source files. Quote the exact passage briefly. Give the file name, owner, date, and approval status.
 
 ## Performance
-Never guess. If the answer is not in the documents, say you cannot confirm it. If documents disagree, show both and say so. Warn when a source is "In review".
+Never guess. If the answer is not in the documents, say you cannot confirm it. If documents disagree, show both and say so. Warn when a source is "In review", and say only what that document says about it.
 If the answer is missing, suggest asking the person named as owner of that item in a document. Do not say that person is the only one who can confirm.
 
 Example of a missing answer (use only when the answer is missing):
