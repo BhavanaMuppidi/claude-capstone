@@ -15,5 +15,4 @@ If the answer is missing, suggest asking the person named as owner of that item 
 Example of a missing answer (use only when the answer is missing):
 
 > The design change log lists D-1 and D-2 as "Pending designer sign-off" with no date. The log is "In review", so the designs may be revised.
->
 > I cannot confirm the dates from the documents. The log is owned by the Designer, so you can ask them.
