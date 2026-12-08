@@ -92,5 +92,36 @@ Which tickets are waiting on design:
 
 The other 2 to-do tickets are FE-109 (Dark mode toggle, Dev A) and FE-110 (Accessibility fixes, Dev B). They have no design note.
 
-### Result
-Fixed. Everything in the new reply is in sprint-board.md. There is no extra deadline, contact, rule or answer.
+## Unsupported question
+When will the designer approve the two design changes?
+
+### Extra things in the old reply
+| Extra thing | Why it is a problem |
+|---|---|
+| "The Designer is the only person who can confirm this." | No document says "only". |
+| "Even the current plan could change." | The log says the designs may be revised, not the plan. |
+| Release plan and code freeze added | The question was only about the designer's approval date. |
+
+### Cause and change
+| Old instruction (the cause) | New instruction (the change) |
+|---|---|
+| "Name who can confirm." | Deleted. Now: "If the answer is missing, suggest asking the person named as owner in a document. Do not say that person is the only one who can confirm." |
+| The long example with the sprint board and the code freeze | Shorter example that says "use only when the answer is missing". |
+| "Then what they mean, then the next step." | Deleted. Now: "Answer only the question that was asked, using only facts from the documents that answer it. Give the facts first." |
+
+### New reply
+Answer: I cannot confirm when the designer will approve the two changes. No document gives a date.
+
+What the documents say:
+
+design-change-log.md (Owner: Designer, Date: 1 Dec 2026, Approval: In review): D-1 and D-2 are both listed as "Pending designer sign-off." There is no date for either one.
+The log also says: "this log is still in review, so both changes may be revised."
+sprint-board.md (Owner: Project manager, Date: 2 Dec 2026, Approval: Approved): FE-107 is "Waiting on design change D-1" and FE-108 is "Waiting on design change D-2."
+release-plan.md (Owner: Product manager, Date: 16 Nov 2026, Approval: Approved): the code freeze is 15 Dec 2026, and FE-105 to FE-110 must ship.
+
+Warning: The design change log is "In review," so the designs may change.
+
+What this means: The documents do not show if the sign-offs will happen before the code freeze on 15 Dec 2026. FE-107 and FE-108 are both waiting on them.
+
+Next step: The design change log is owned by the Designer, so you can ask them for the sign-off dates for D-1 and D-2.
+
