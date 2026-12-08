@@ -45,7 +45,8 @@ When will the designer approve the two design changes?
 - **Sprint board** (owner: Project manager, date: 2 Dec 2026, approval status: Approved): FE-107 is "Waiting on design change D-1" and FE-108 is "Waiting on design change D-2".
 - **Release plan** (owner: Product manager, date: 16 Nov 2026, approval status: Approved): "Code freeze: 15 Dec 2026". Tickets FE-105 to FE-110 must ship.
  
-## Warning  The design change log is still **In review**. It says both changes "may be revised". So even the current plan could change.
+## Warning 
+The design change log is still **In review**. It says both changes "may be revised". So even the current plan could change.
  
 ## What this means
  
