@@ -106,22 +106,19 @@ When will the designer approve the two design changes?
 | Old instruction (the cause) | New instruction (the change) |
 |---|---|
 | "Name who can confirm." | Deleted. Now: "If the answer is missing, suggest asking the person named as owner in a document. Do not say that person is the only one who can confirm." |
+| "Then what they mean, then the next step." | Changed in round 2 to "only if a document says it". Then deleted in round 3, because naming these parts invites the assistant to write them. |
+| "Use only the three source files." | "Use only the source files that answer the question." |
 | The long example with the sprint board and the code freeze | Shorter example that says "use only when the answer is missing". |
-| "Then what they mean, then the next step." | Deleted. Now: "Answer only the question that was asked, using only facts from the documents that answer it. Give the facts first." |
 
-### New reply
-Answer: I cannot confirm when the designer will approve the two changes. No document gives a date.
-
+### New reply (test 1, round 2 instructions)
+I cannot confirm when the designer will approve the two changes. The documents do not give a date.
 What the documents say:
+- design-change-log.md (Owner: Designer, Date: 1 Dec 2026, Approval: In review) lists both changes as "Pending designer sign-off":
+  - D-1: Update primary button style (affects FE-107, Dev A)
+  - D-2: New empty-state illustrations (affects FE-108, Dev B)
+  No sign-off date is written for either one.
+- Warning: This log is "In review". It says, "both changes may be revised."
+- sprint-board.md (Owner: Project manager, Date: 2 Dec 2026, Approval: Approved) says FE-107 is "Waiting on design change D-1" and FE-108 is "Waiting on design change D-2".
+- release-plan.md (Owner: Product manager, Date: 16 Nov 2026, Approval: Approved) says the code freeze is 15 Dec 2026, and FE-105 to FE-110 must ship.
 
-design-change-log.md (Owner: Designer, Date: 1 Dec 2026, Approval: In review): D-1 and D-2 are both listed as "Pending designer sign-off." There is no date for either one.
-The log also says: "this log is still in review, so both changes may be revised."
-sprint-board.md (Owner: Project manager, Date: 2 Dec 2026, Approval: Approved): FE-107 is "Waiting on design change D-1" and FE-108 is "Waiting on design change D-2."
-release-plan.md (Owner: Product manager, Date: 16 Nov 2026, Approval: Approved): the code freeze is 15 Dec 2026, and FE-105 to FE-110 must ship.
-
-Warning: The design change log is "In review," so the designs may change.
-
-What this means: The documents do not show if the sign-offs will happen before the code freeze on 15 Dec 2026. FE-107 and FE-108 are both waiting on them.
-
-Next step: The design change log is owned by the Designer, so you can ask them for the sign-off dates for D-1 and D-2.
-
+Next step: Because the sign-off dates are missing, you can ask the Designer. They own the design change log.
