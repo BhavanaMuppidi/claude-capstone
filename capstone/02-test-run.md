@@ -110,7 +110,7 @@ When will the designer approve the two design changes?
 | "Use only the three source files." | "Use only the source files that answer the question." |
 | The long example with the sprint board and the code freeze | Shorter example that says "use only when the answer is missing". |
 
-### New reply (test 1, round 2 instructions)
+### New reply
 I cannot confirm when the designer will approve the two changes. The documents do not give a date.
 What the documents say:
 - design-change-log.md (Owner: Designer, Date: 1 Dec 2026, Approval: In review) lists both changes as "Pending designer sign-off":
