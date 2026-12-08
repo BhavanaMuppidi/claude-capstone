@@ -1,4 +1,4 @@
-# Question
+# Supported Question
 
 How many tickets are left to do, and are any of them waiting on design?
 
@@ -33,3 +33,24 @@ The design changes are tracked in `design-change-log.md` (Owner: Designer, Date:
 ## Next step
 
 The documents do not give a sign-off date for D-1 or D-2. I cannot confirm when they will be approved. Please ask the designer for those dates, because the code freeze is on 15 Dec 2026 (`release-plan.md`, Owner: Product manager, Date: 16 Nov 2026, Approved).
+# Unsupported Question
+ 
+When will the designer approve the two design changes?
+ 
+#  Answer
+ 
+## Facts
+ 
+- **Design change log** (owner: Designer, date: 1 Dec 2026, approval status: **In review**): D-1 and D-2 are both listed as "Pending designer sign-off". There is no sign-off date for either one.
+- **Sprint board** (owner: Project manager, date: 2 Dec 2026, approval status: Approved): FE-107 is "Waiting on design change D-1" and FE-108 is "Waiting on design change D-2".
+- **Release plan** (owner: Product manager, date: 16 Nov 2026, approval status: Approved): "Code freeze: 15 Dec 2026". Tickets FE-105 to FE-110 must ship.
+ 
+## Warning  The design change log is still **In review**. It says both changes "may be revised". So even the current plan could change.
+ 
+## What this means
+ 
+I cannot confirm when the designer will approve D-1 and D-2. The documents do not give a date. Because of this, I also cannot say if FE-107 and FE-108 will be ready before the code freeze on 15 Dec 2026. Both tickets must ship.
+ 
+## Next step
+ 
+Please ask the **Designer** for a committed sign-off date for D-1 and D-2. The Designer is the only person who can confirm this.
