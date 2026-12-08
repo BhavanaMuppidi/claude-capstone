@@ -1,12 +1,12 @@
 # Diligence Statement
-
-**What Claude drafted:** Claude drafted the documents for my AI
-assistant. It also helped keep the word limit and checked the
-ticket counts.
-
-**What I checked myself:** I checked that the information in the
-answers is correct. I compared the outputs when I changed the
-instructions. I saw that extra information was added because of my
-instructions.
-
+ 
+**What Claude drafted:** Claude drafted the delegation table, the
+assistant instructions and their revisions, the test replies, and
+this statement.
+ 
+**What I checked myself:** I ran the test in a new chat. After each
+round, I changed the instructions and compared the new reply with the
+old one. I checked that the reply to the unsupported question does
+not give a sign-off date.
+ 
 **Responsibility:** I am responsible for the final result.
