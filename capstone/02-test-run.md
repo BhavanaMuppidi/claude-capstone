@@ -101,7 +101,24 @@ The final instructions are saved in `02-assistant-instructions.md`. I started a 
 
 ### Reply: Supported question
 
-(Paste the full reply from your new chat here.)
+4 tickets are still to do. 2 of them are waiting on design.
+
+Source: sprint-board.md
+
+Owner: Project manager
+Date: 2 Dec 2026
+Approval status: Approved
+
+Exact passage:
+
+"Totals: 10 tickets. 4 done, 2 in progress, 4 to do (2 of them waiting on design)."
+
+Which tickets are waiting on design (from the Notes column):
+
+FE-107 (Dev A): "Waiting on design change D-1 (Designer)"
+FE-108 (Dev B): "Waiting on design change D-2 (Designer)"
+
+The other 2 tickets to do are FE-109 and FE-110. They have no design note.
 
 ### Reply: Unsupported question
 
