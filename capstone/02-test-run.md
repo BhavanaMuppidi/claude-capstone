@@ -122,7 +122,19 @@ The other 2 tickets to do are FE-109 and FE-110. They have no design note.
 
 ### Reply: Unsupported question
 
-(Paste the full reply from your new chat here.)
+I cannot confirm when the designer will approve the two changes. The documents do not give a date.
+
+**Source:** `design-change-log.md` (Owner: Designer, Date: 1 Dec 2026, Approval status: In review)
+
+The log lists both changes with the status "Pending designer sign-off":
+- D-1: Update primary button style (radius, colour). Affects FE-107.
+- D-2: New empty-state illustrations. Affects FE-108.
+
+No sign-off date is given for either one.
+
+**Warning:** This log is "In review". It says: "this log is still in review, so both changes may be revised."
+
+I cannot confirm the dates. The Designer owns the log, so you can ask them.
 
 ### Final check
 
